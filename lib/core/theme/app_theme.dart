@@ -39,7 +39,7 @@ abstract final class AppTheme {
         bodyMedium: sans.bodyMedium?.copyWith(color: AppColors.textSecondary),
         labelLarge: sans.labelLarge?.copyWith(
           fontWeight: FontWeight.w600,
-          letterSpacing: 0.6,
+          letterSpacing: 0.4,
         ),
       ),
       appBarTheme: const AppBarTheme(
@@ -52,7 +52,7 @@ abstract final class AppTheme {
       cardTheme: CardThemeData(
         color: AppColors.white,
         elevation: 0,
-        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(28)),
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(24)),
         margin: EdgeInsets.zero,
       ),
       inputDecorationTheme: InputDecorationTheme(
@@ -62,7 +62,10 @@ abstract final class AppTheme {
           borderRadius: BorderRadius.circular(20),
           borderSide: BorderSide.none,
         ),
-        contentPadding: const EdgeInsets.symmetric(horizontal: 18, vertical: 14),
+        contentPadding: const EdgeInsets.symmetric(
+          horizontal: 18,
+          vertical: 14,
+        ),
       ),
       dividerColor: AppColors.mint,
     );

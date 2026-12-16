@@ -1,24 +1,22 @@
-/// Compile-time configuration for API and ML pipeline.
+/// Compile-time configuration for Hibiki v2.
 ///
-/// Run with backend:
-/// `flutter run --dart-define=SANCTUARY_API_BASE=https://your.api --dart-define=MOCK_API=false`
-class AppConfig {
-  AppConfig._();
-
+/// Override values via `--dart-define`:
+/// `flutter run --dart-define=API_BASE_URL=https://api.hibiki.app --dart-define=CLOUD_SYNC_ENABLED=true`
+abstract final class AppConfig {
   static const String apiBaseUrl = String.fromEnvironment(
-    'SANCTUARY_API_BASE',
-    defaultValue: 'https://api.resonant-sanctuary.example',
+    'API_BASE_URL',
+    defaultValue: '',
   );
 
-  /// When true, [VoiceAnalysisService] skips HTTP and returns a deterministic sample.
-  static const bool useMockApi = bool.fromEnvironment(
-    'MOCK_API',
+  static const bool cloudSyncEnabled = bool.fromEnvironment(
+    'CLOUD_SYNC_ENABLED',
     defaultValue: false,
   );
 
-  /// When true (and mock is off), runs [LocalMoodClassifier] inside the app.
-  static const bool useOnDeviceModel = bool.fromEnvironment(
-    'ON_DEVICE_ML',
-    defaultValue: true,
+  static const bool otaMlEnabled = bool.fromEnvironment(
+    'OTA_ML_ENABLED',
+    defaultValue: false,
   );
+
+  static bool get hasRemoteBackend => apiBaseUrl.trim().isNotEmpty;
 }

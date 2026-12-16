@@ -11,7 +11,7 @@ abstract final class AppColors {
   static const Color limeBadge = Color(0xFFD9F2B1);
   static const Color textPrimary = Color(0xFF1E1E1E);
   static const Color textSecondary = Color(0xFF6B7280);
-  static const Color tenseBar = Color(0xFF9B4D4D);
+  static const Color tenseAccent = Color(0xFF9B4D4D);
   static const Color white = Color(0xFFFFFFFF);
   static const Color navHighlight = Color(0xFFE3F0E8);
 }

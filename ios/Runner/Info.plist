@@ -7,9 +7,9 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>$(DEVELOPMENT_LANGUAGE)</string>
 	<key>CFBundleDisplayName</key>
-	<string>Resonant Sanctuary</string>
+	<string>Hibiki</string>
 	<key>NSMicrophoneUsageDescription</key>
-	<string>We record short voice samples to estimate stress and personalize your sanctuary.</string>
+	<string>Hibiki records short voice check-ins on your device to estimate stress and personalize anti-stress practices.</string>
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>
@@ -17,7 +17,7 @@
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
-	<string>hibiki1</string>
+	<string>hibiki</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
